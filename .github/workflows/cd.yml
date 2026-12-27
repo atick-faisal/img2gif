@@ -48,7 +48,7 @@ jobs:
       contents: read
     environment:
       name: pypi
-      url: https://pypi.org/p/img2gif
+      url: https://pypi.org/p/imgif
 
     steps:
       - name: 📥 Checkout code
@@ -87,6 +87,6 @@ jobs:
 
       - name: 🎊 Celebrate
         run: |
-          echo "🎉 Successfully published img2gif to PyPI!"
+          echo "🎉 Successfully published imgif to PyPI!"
           echo "📦 Package is now available for installation"
-          echo "   pip install img2gif"
+          echo "   pip install imgif"
