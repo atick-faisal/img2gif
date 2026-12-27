@@ -47,7 +47,7 @@ Each test file follows this structure:
 """Tests for module_name module."""
 
 import pytest
-from imgif import ClassToTest
+from img2gif import ClassToTest
 
 
 class TestClassName:
@@ -395,7 +395,7 @@ def test_config_workflow(temp_image_dir, tmp_path):
 
 ```python
 from click.testing import CliRunner
-from imgif.cli import main
+from img2gif.cli import main
 
 
 def test_cli_basic(temp_image_dir, tmp_path):

@@ -190,7 +190,7 @@ Write tests before implementing:
 ```python
 # tests/test_new_feature.py
 import pytest
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 
 def test_new_feature():
@@ -320,7 +320,7 @@ Follow these guidelines:
 ```python
 import pytest
 from pathlib import Path
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 
 class TestConverter:
@@ -488,7 +488,7 @@ Runs on every push and PR:
 
 #### CD Workflow
 
-Runs on tags/releases:
+Runs when a GitHub Release is published:
 
 - Linting
 - Testing
@@ -549,10 +549,13 @@ Reviewers will check:
 Releases are handled by maintainers:
 
 1. Update version in `pyproject.toml`
-2. Update `CHANGELOG.md`
-3. Create git tag: `git tag v0.2.0`
-4. Push tag: `git push origin v0.2.0`
-5. GitHub Actions publishes to PyPI
+2. Run `uv lock` so the lock file has the new version (CI fails without it)
+3. Update `CHANGELOG.md`
+4. Commit, push to `main`, and wait for CI to pass
+5. Publish a GitHub Release, which also creates the tag: `gh release create v0.3.0`
+6. GitHub Actions publishes to PyPI
+
+Pushing a tag on its own does not publish anything.
 
 ### Versioning
 

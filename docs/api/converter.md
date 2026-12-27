@@ -5,14 +5,14 @@ The `ImageToGifConverter` class is the main interface for converting image seque
 ## Class Definition
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 
 class ImageToGifConverter:
     """Converts sequences of images into animated GIF files."""
 ```
 
-**Module:** `imgif.converter`
+**Module:** `img2gif.converter`
 
 **Source:** `src/img2gif/converter.py`
 
@@ -31,7 +31,7 @@ def __init__(self) -> None
 **Example:**
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 ```
@@ -124,7 +124,7 @@ def convert_with_config(
 **Examples:**
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 # Basic config usage
 config = GifConfig(fps=10, optimize=True)
@@ -323,7 +323,7 @@ def _create_gif_with_config(
 For quick conversions with default settings:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 converter.convert("./images", "output.gif")
@@ -346,7 +346,7 @@ converter.convert("./project3/frames", "./project3/output.gif")
 For fine-grained control:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 config = GifConfig(fps=24, optimize=True, width=800, quality=90)
 
@@ -359,8 +359,8 @@ converter.convert_with_config("./images", "output.gif", config)
 Handle exceptions gracefully:
 
 ```python
-from imgif import ImageToGifConverter
-from imgif import InvalidInputError, NoImagesFoundError, ConversionError
+from img2gif import ImageToGifConverter
+from img2gif import InvalidInputError, NoImagesFoundError, ConversionError
 
 converter = ImageToGifConverter()
 
@@ -380,7 +380,7 @@ Check supported formats before processing:
 
 ```python
 import os
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 formats = converter.get_supported_formats()
@@ -420,7 +420,7 @@ The `ImageToGifConverter` class is **not thread-safe**. Each thread should creat
 
 ```python
 from concurrent.futures import ThreadPoolExecutor
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 
 def convert_batch(input_dir, output_path):

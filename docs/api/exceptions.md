@@ -14,7 +14,7 @@ Exception
     └── InvalidConfigurationError
 ```
 
-**Module:** `imgif.exceptions`
+**Module:** `img2gif.exceptions`
 
 **Source:** `src/img2gif/exceptions.py`
 
@@ -34,7 +34,7 @@ class Img2GifError(Exception):
 Use this to catch all imgif-related errors:
 
 ```python
-from imgif import ImageToGifConverter, Img2GifError
+from img2gif import ImageToGifConverter, Img2GifError
 
 converter = ImageToGifConverter()
 
@@ -66,7 +66,7 @@ class InvalidInputError(Img2GifError):
 **Examples:**
 
 ```python
-from imgif import ImageToGifConverter, InvalidInputError
+from img2gif import ImageToGifConverter, InvalidInputError
 
 converter = ImageToGifConverter()
 
@@ -113,7 +113,7 @@ class NoImagesFoundError(Img2GifError):
 **Examples:**
 
 ```python
-from imgif import ImageToGifConverter, NoImagesFoundError
+from img2gif import ImageToGifConverter, NoImagesFoundError
 
 converter = ImageToGifConverter()
 
@@ -163,7 +163,7 @@ class ImageLoadError(Img2GifError):
 **Examples:**
 
 ```python
-from imgif import ImageToGifConverter, ImageLoadError
+from img2gif import ImageToGifConverter, ImageLoadError
 
 converter = ImageToGifConverter()
 
@@ -207,7 +207,7 @@ class ConversionError(Img2GifError):
 **Examples:**
 
 ```python
-from imgif import ImageToGifConverter, ConversionError
+from img2gif import ImageToGifConverter, ConversionError
 
 converter = ImageToGifConverter()
 
@@ -251,7 +251,7 @@ class InvalidConfigurationError(Img2GifError):
 **Examples:**
 
 ```python
-from imgif import GifConfig, InvalidConfigurationError
+from img2gif import GifConfig, InvalidConfigurationError
 
 # Invalid FPS
 try:
@@ -311,7 +311,7 @@ except InvalidConfigurationError as e:
 ### Catch All imgif Errors
 
 ```python
-from imgif import ImageToGifConverter, Img2GifError
+from img2gif import ImageToGifConverter, Img2GifError
 
 converter = ImageToGifConverter()
 
@@ -325,7 +325,7 @@ except Img2GifError as e:
 ### Catch Specific Errors
 
 ```python
-from imgif import (
+from img2gif import (
     ImageToGifConverter,
     InvalidInputError,
     NoImagesFoundError,
@@ -355,7 +355,7 @@ except ConversionError as e:
 
 ```python
 import logging
-from imgif import ImageToGifConverter, Img2GifError
+from img2gif import ImageToGifConverter, Img2GifError
 
 logger = logging.getLogger(__name__)
 
@@ -397,7 +397,7 @@ def create_gif_safely(input_path, output_path):
 
 ```python
 import time
-from imgif import ImageToGifConverter, ConversionError
+from img2gif import ImageToGifConverter, ConversionError
 
 
 def create_gif_with_retry(input_path, output_path, max_retries=3):
@@ -421,7 +421,7 @@ def create_gif_with_retry(input_path, output_path, max_retries=3):
 
 ```python
 from pathlib import Path
-from imgif import ImageToGifConverter, ImageLoadError
+from img2gif import ImageToGifConverter, ImageLoadError
 
 
 def create_gif_skip_corrupted(input_dir, output_path):

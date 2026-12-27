@@ -7,7 +7,7 @@ Get up and running with imgif in 5 minutes!
 ### 1. Import the Library
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 ```
 
 ### 2. Create a Converter
@@ -48,7 +48,7 @@ imgif ./my_images output.gif --loop 3
 For more control, use `GifConfig`:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 # Create configuration
 config = GifConfig(
@@ -107,7 +107,7 @@ converter.convert_with_config("./frames", "output.gif", config)
 imgif provides clear error messages:
 
 ```python
-from imgif import ImageToGifConverter, InvalidInputError
+from img2gif import ImageToGifConverter, InvalidInputError
 
 converter = ImageToGifConverter()
 

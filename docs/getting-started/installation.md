@@ -15,6 +15,9 @@ pip install imgif
 
 This will install imgif and all required dependencies.
 
+!!! note "Package name vs. import name"
+    Install the package as `imgif`, but import it in Python as `img2gif`.
+
 ## Install from Source
 
 For development or to get the latest features:
@@ -28,7 +31,7 @@ cd img2gif
 uv sync
 
 # Or using pip
-pip install -e ".[dev]"
+pip install -e .
 ```
 
 ## Verify Installation
@@ -36,11 +39,11 @@ pip install -e ".[dev]"
 Check that imgif is installed correctly:
 
 ```bash
-# Check version
+# Check the CLI
 imgif --help
 
-# Or in Python
-python -c "import imgif; print(imgif.__version__)"
+# Check the version in Python
+python -c "import img2gif; print(img2gif.__version__)"
 ```
 
 ## Dependencies
@@ -53,12 +56,14 @@ imgif requires the following packages:
 
 All dependencies are automatically installed.
 
-## Optional Dependencies
+## Development Dependencies
+
+These are only needed to work on imgif itself, so run the commands from a clone of the repository.
 
 For development:
 
 ```bash
-pip install imgif[dev]
+uv sync
 ```
 
 This includes:
@@ -70,7 +75,7 @@ This includes:
 For documentation:
 
 ```bash
-pip install imgif[docs]
+uv sync --group docs
 ```
 
 This includes:

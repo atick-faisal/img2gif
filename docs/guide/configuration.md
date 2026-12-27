@@ -7,7 +7,7 @@ This guide explains all configuration options available through the `GifConfig` 
 The `GifConfig` class provides fine-grained control over GIF generation. It's used with the `convert_with_config()` method:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 config = GifConfig(fps=10, loop=0, optimize=True, width=800)
 
@@ -265,7 +265,7 @@ sprite_config = GifConfig(
 You can also use the `create_config()` factory function:
 
 ```python
-from imgif import create_config
+from img2gif import create_config
 
 # Equivalent to GifConfig(fps=10, optimize=True)
 config = create_config(fps=10, optimize=True)
@@ -274,7 +274,7 @@ config = create_config(fps=10, optimize=True)
 This is useful for programmatic configuration:
 
 ```python
-from imgif import create_config
+from img2gif import create_config
 
 
 def make_gif_config(profile: str):

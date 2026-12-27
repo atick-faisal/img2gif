@@ -7,7 +7,7 @@ Here are some practical examples demonstrating different use cases for imgif.
 Create a simple animated GIF from a directory of images:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 converter.convert(
@@ -23,7 +23,7 @@ converter.convert(
 Create a GIF with different duration for each frame:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 
@@ -38,7 +38,7 @@ converter.convert(
 Create a smaller, optimized GIF perfect for web use:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 # Configure for web optimization
 config = GifConfig(
@@ -60,7 +60,7 @@ converter.convert_with_config(
 Create a high-quality GIF for presentations:
 
 ```python
-from imgif import GifConfig, ImageToGifConverter
+from img2gif import GifConfig, ImageToGifConverter
 
 config = GifConfig(
     fps=30,  # smooth 30 fps
@@ -80,7 +80,7 @@ converter.convert_with_config(
 You can also use imgif with a single image (useful for format conversion):
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 converter.convert(input_path="./image.png", output_path="./output.gif", duration=1.0)
@@ -94,7 +94,7 @@ Create an animation from matplotlib plots:
 import matplotlib.pyplot as plt
 import numpy as np
 from pathlib import Path
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 # Create temporary directory for frames
 frames_dir = Path("./temp_frames")
@@ -130,7 +130,7 @@ print("Animation created successfully!")
 Create game sprite animations:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 # Create a looping sprite animation
 config = GifConfig(
@@ -152,7 +152,7 @@ converter.convert_with_config(
 Create a loading spinner animation that plays once:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 config = GifConfig(
     fps=24,  # smooth animation
@@ -173,7 +173,7 @@ converter.convert_with_config(
 Create a tutorial GIF with different timing for each step:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 
@@ -192,7 +192,7 @@ converter.convert(
 imgif supports various image formats:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 
@@ -214,8 +214,8 @@ converter.convert(
 Handle errors gracefully in production code:
 
 ```python
-from imgif import ImageToGifConverter
-from imgif import InvalidInputError, NoImagesFoundError, ImageLoadError, ConversionError
+from img2gif import ImageToGifConverter
+from img2gif import InvalidInputError, NoImagesFoundError, ImageLoadError, ConversionError
 
 converter = ImageToGifConverter()
 

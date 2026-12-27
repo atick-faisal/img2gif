@@ -5,7 +5,7 @@ The `GifConfig` class provides configuration options for customizing GIF generat
 ## Class Definition
 
 ```python
-from imgif import GifConfig
+from img2gif import GifConfig
 
 
 @dataclass
@@ -13,7 +13,7 @@ class GifConfig:
     """Configuration options for GIF generation."""
 ```
 
-**Module:** `imgif.config`
+**Module:** `img2gif.config`
 
 **Source:** `src/img2gif/config.py`
 
@@ -57,7 +57,7 @@ def __init__(
 **Examples:**
 
 ```python
-from imgif import GifConfig
+from img2gif import GifConfig
 
 # Default configuration
 config = GifConfig()
@@ -364,7 +364,7 @@ Factory function to create a GifConfig with custom parameters.
 def create_config(**kwargs: object) -> GifConfig
 ```
 
-**Module:** `imgif.config`
+**Module:** `img2gif.config`
 
 **Parameters:**
 
@@ -379,7 +379,7 @@ def create_config(**kwargs: object) -> GifConfig
 **Examples:**
 
 ```python
-from imgif import create_config
+from img2gif import create_config
 
 # Equivalent to GifConfig(fps=10, optimize=True)
 config = create_config(fps=10, optimize=True)
@@ -471,7 +471,7 @@ social_config = GifConfig(fps=15, optimize=True, width=640, maintain_aspect_rati
 ### Basic Usage
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 config = GifConfig(fps=10, optimize=True)
 converter = ImageToGifConverter()

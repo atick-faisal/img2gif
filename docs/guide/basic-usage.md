@@ -16,7 +16,7 @@ The `ImageToGifConverter` class is the main entry point for creating animated GI
 The simplest way to create a GIF:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 converter = ImageToGifConverter()
 converter.convert(input_path="./images", output_path="./output.gif", duration=0.5, loop=0)
@@ -34,7 +34,7 @@ converter.convert(input_path="./images", output_path="./output.gif", duration=0.
 For more control, use `convert_with_config()` with a `GifConfig` object:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 config = GifConfig(fps=10, loop=0, width=800, optimize=True)
 
@@ -207,7 +207,7 @@ converter.convert("./images", "output.gif")
 imgif provides specific exceptions for different error scenarios:
 
 ```python
-from imgif import (
+from img2gif import (
     ImageToGifConverter,
     InvalidInputError,
     NoImagesFoundError,
@@ -238,7 +238,7 @@ See the [Exceptions API reference](../api/exceptions.md) for details on each exc
 For most use cases, the simple pattern is enough:
 
 ```python
-from imgif import ImageToGifConverter
+from img2gif import ImageToGifConverter
 
 ImageToGifConverter().convert("./screenshots", "./demo.gif", duration=0.5)
 ```
@@ -261,7 +261,7 @@ converter.convert("./set3", "./animation3.gif")
 Create a configuration once and use it multiple times:
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 # Define once
 web_config = GifConfig(fps=10, optimize=True, width=800)

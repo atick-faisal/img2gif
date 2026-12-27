@@ -19,7 +19,7 @@ Turn your image sequences into delightful animated GIFs with just a few lines of
 === "Python API"
 
     ```python
-    from imgif import ImageToGifConverter
+    from img2gif import ImageToGifConverter
 
     # Create converter
     converter = ImageToGifConverter()
@@ -50,7 +50,7 @@ Turn your image sequences into delightful animated GIFs with just a few lines of
 === "Advanced Config"
 
     ```python
-    from imgif import ImageToGifConverter, GifConfig
+    from img2gif import ImageToGifConverter, GifConfig
 
     # Create custom configuration
     config = GifConfig(fps=10, loop=0, width=800, optimize=True, maintain_aspect_ratio=True)

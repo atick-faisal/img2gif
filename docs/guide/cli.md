@@ -441,7 +441,7 @@ imgif ./frames output.gif --fps 10 --optimize
 ### Equivalent Python Code
 
 ```python
-from imgif import ImageToGifConverter, GifConfig
+from img2gif import ImageToGifConverter, GifConfig
 
 config = GifConfig(fps=10, optimize=True)
 converter = ImageToGifConverter()
