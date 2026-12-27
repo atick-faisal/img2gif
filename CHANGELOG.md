@@ -7,11 +7,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-27
+
 ### 💥 Breaking Changes
 - 🐍 Drop support for Python 3.9 and 3.10 (both end of life)
 
+### ✨ Features
+- 🐍 Add Python 3.15 support
+
+### 🐛 Fixes
+- 🏷️ Report the real version in `img2gif.__version__` (it was stuck at `0.1.0`)
+- 💻 Show the correct `imgif` command in the `--help` examples
+
+### 📚 Documentation
+- 📦 Use the correct `img2gif` module name in all code examples
+- 📝 Correct the development install and release instructions
+
 ### 🔄 CI/CD
 - 🧪 Test on Python 3.11 to 3.15, plus Windows and macOS on 3.15
+
+## [0.2.2] - 2025-10-29
+
+### ✨ Features
+- 🐍 Add Python 3.14 support
+
+### 📚 Documentation
+- 📝 Update documentation to reflect Python 3.14 support
+- 🔧 Use the `uv run` prefix in all development commands
+
+### 🔄 CI/CD
+- 🧪 Test on Python 3.9, 3.11 and 3.14
 
 ## [0.2.1] - 2025-10-29
 
@@ -57,5 +82,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 📊 100% test coverage
 - 🐍 Matrix testing across Python 3.9, 3.11, 3.13
 
+[Unreleased]: https://github.com/atick-faisal/img2gif/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/atick-faisal/img2gif/compare/v0.2.2...v0.3.0
+[0.2.2]: https://github.com/atick-faisal/img2gif/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/atick-faisal/img2gif/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/atick-faisal/img2gif/releases/tag/v0.2.0
