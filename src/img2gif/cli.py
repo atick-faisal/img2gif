@@ -116,10 +116,10 @@ def main(
 
     \b
     Examples:
-        img2gif ./frames output.gif
-        img2gif ./frames output.gif --fps 10
-        img2gif ./frames output.gif --duration 0.5 --loop 3
-        img2gif ./frames output.gif --width 800 --optimize
+        imgif ./frames output.gif
+        imgif ./frames output.gif --fps 10
+        imgif ./frames output.gif --duration 0.5 --loop 3
+        imgif ./frames output.gif --width 800 --optimize
     """
     try:
         # Show welcome message 👋
