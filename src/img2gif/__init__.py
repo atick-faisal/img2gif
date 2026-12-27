@@ -6,12 +6,16 @@ sequences of images. It's designed to be easy to use while offering powerful
 configuration options for advanced users.
 
 Example:
-    >>> from imgif import ImageToGifConverter
+    >>> from img2gif import ImageToGifConverter
     >>> converter = ImageToGifConverter()
     >>> converter.convert("./images", "output.gif", duration=0.5)
 """
 
-__version__ = "0.1.0"
+from importlib.metadata import version
+
+# Read from package metadata so pyproject.toml is the only place to bump the version.
+# The distribution is named "imgif" even though the module is "img2gif".
+__version__ = version("imgif")
 __author__ = "Atick Faisal"
 __license__ = "MIT"
 
