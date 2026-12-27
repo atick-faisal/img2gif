@@ -6,7 +6,6 @@ including frame duration, quality, size, and optimization settings.
 """
 
 from dataclasses import dataclass
-from typing import Optional
 
 from .exceptions import InvalidConfigurationError
 from .types import Duration
@@ -38,11 +37,11 @@ class GifConfig:
 
     duration: Duration = 1.0
     loop: int = 0
-    fps: Optional[float] = None
+    fps: float | None = None
     quality: int = 85
     optimize: bool = False
-    width: Optional[int] = None
-    height: Optional[int] = None
+    width: int | None = None
+    height: int | None = None
     maintain_aspect_ratio: bool = True
 
     def __post_init__(self) -> None:

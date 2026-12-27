@@ -6,7 +6,6 @@ using the click library for argument parsing and rich for beautiful output.
 """
 
 from pathlib import Path
-from typing import Optional
 
 import click
 from rich.console import Console
@@ -99,12 +98,12 @@ def main(
     input_path: Path,
     output_path: Path,
     duration: float,
-    fps: Optional[float],
+    fps: float | None,
     loop: int,
     quality: int,
     optimize: bool,
-    width: Optional[int],
-    height: Optional[int],
+    width: int | None,
+    height: int | None,
     no_aspect_ratio: bool,
     verbose: bool,
 ) -> None:

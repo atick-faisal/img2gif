@@ -136,34 +136,30 @@ Use type aliases for complex types:
 ```python
 # types.py
 from pathlib import Path
-from typing import Union
 
-PathLike = Union[str, Path]
-Duration = Union[float, list[float]]
+PathLike = str | Path
+Duration = float | list[float]
 ```
 
 ### Optional Types
 
-Use `Optional` for parameters that can be `None`:
+Use `X | None` for parameters that can be `None`:
 
 ```python
-from typing import Optional
-
-
 def resize(
     self,
-    width: Optional[int] = None,
-    height: Optional[int] = None,
+    width: int | None = None,
+    height: int | None = None,
 ) -> tuple[int, int]:
     pass
 ```
 
 ### Modern Type Syntax
 
-Use Python 3.9+ type syntax when possible:
+Use modern type syntax when possible:
 
 ```python
-# Good (Python 3.9+)
+# Good
 def get_files(self) -> list[Path]:
     return []
 

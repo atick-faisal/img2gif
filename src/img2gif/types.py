@@ -6,13 +6,13 @@ used throughout the library to ensure type safety and clear interfaces.
 """
 
 from pathlib import Path
-from typing import Protocol, Union
+from typing import Protocol
 
 # Type aliases for clarity
-PathLike = Union[str, Path]
+PathLike = str | Path
 """Type alias for anything that can represent a file path."""
 
-Duration = Union[float, list[float]]
+Duration = float | list[float]
 """Type alias for frame duration - can be single float or list of floats per frame."""
 
 
