@@ -122,9 +122,7 @@ Test across multiple Python versions:
 hatch run test:all
 
 # Test on specific version
-hatch run test:py39   # Python 3.9
-hatch run test:py311  # Python 3.11
-hatch run test:py313  # Python 3.13
+hatch run +py=3.11 test:all
 ```
 
 ## Writing Tests
@@ -569,7 +567,8 @@ Tests run automatically on:
 
 - Every push to branches
 - Every pull request
-- All supported Python versions (3.9, 3.11, 3.13)
+- All supported Python versions (3.11, 3.12, 3.13, 3.14, 3.15) on Ubuntu
+- Windows and macOS on Python 3.15
 
 ### Local CI Simulation
 

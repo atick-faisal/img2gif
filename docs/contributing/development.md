@@ -6,7 +6,7 @@ Welcome to the imgif development guide! This guide will help you set up your dev
 
 Before you begin, ensure you have:
 
-- Python 3.9 or higher
+- Python 3.11 or higher
 - [uv](https://github.com/astral-sh/uv) package manager
 - Git
 - A GitHub account (for contributing)
@@ -306,13 +306,11 @@ hatch run pytest --cov=src --cov-report=html
 Test across multiple Python versions:
 
 ```bash
-# Test on all Python versions (3.9, 3.11, 3.14)
+# Test on all Python versions (3.11, 3.12, 3.13, 3.14, 3.15)
 hatch run test:all
 
 # Test on specific version
-hatch run test:py39
-hatch run test:py311
-hatch run test:py314
+hatch run +py=3.11 test:all
 ```
 
 ### Writing Tests
@@ -485,7 +483,7 @@ git commit --no-verify -m "emergency fix"
 Runs on every push and PR:
 
 - Linting with ruff
-- Tests on Python 3.9, 3.11, 3.14
+- Tests on Python 3.11, 3.12, 3.13, 3.14, 3.15 (Ubuntu), plus Windows and macOS on 3.15
 - Coverage reporting
 
 #### CD Workflow

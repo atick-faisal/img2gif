@@ -149,7 +149,7 @@ def generate_different_sizes(
         (200, 200, 100),
     ]
 
-    for size, color in zip(sizes, colors):
+    for size, color in zip(sizes, colors, strict=True):
         img = Image.new("RGB", size, color=color)
 
         # Draw size label
